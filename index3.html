@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginForm</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+   <form action="message.html">
+    <fieldset>
+        <legend>Personal Details</legend>
+    <table>
+        <tr>
+            <td><label for="name" >FirstName</label></td>
+            <td><input type="text" name="Firstname" id="fn" required placeholder="Ex:Chandan"></td>
+        </tr>
+        <tr>
+            <td><label for="lastname">Lastname</label></td>
+            <td><input type="text" name="lastname" id="lastname" required placeholder="Ex:B"></td>
+        </tr>
+        <tr>
+            <td><label for="number">Mobile Number</label></td>
+            <td>
+    <input type="tel" 
+           id="num" 
+           name="number" 
+           placeholder="Ex: 7975863900" 
+           minlength="10" 
+           maxlength="10" 
+           required>
+  </td>
+        </tr>
+        <tr>
+            <td><label for="email">Email</label></td>
+            <td><input type="email" name="email" id="gmail" required placeholder="Ex:abc123@gmail.com"></td>
+        </tr>
+        <tr>
+            <td><label for="password">Password</label></td>
+            <td><input type="password"minlength="5" maxlength="10" name="password" id="password" required placeholder="Min 6 charaacters"></td>
+        </tr>
+        <tr>
+            <td><label for="password">Confirm Password</label></td>
+            <td><input type="password" minlength="5" maxlength="10"name="password" id="password" required placeholder="Min 6 characters"></td>
+        </tr>
+        <tr>
+            <td> <label for="dateOfBirth">DOB</label></td>
+            <td> <input type="date" name="dob" id="DOB" required></td>
+        </tr>
+        <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>  <input type="radio" name="gender" value="male" required><label for="male">Male</label>
+    <input type="radio" name="gender" value="female" required><label for="female">Female</label>
+    <input type="radio" name="gender" value="others" required><label for="others">Others</label></td>
+        </tr>
+        <tr>
+            <td><label for="selectcountry">Select Country</label></td>
+            <td><select name="" id="" required>
+    <option value="india">India</option>
+    <option value="japan">Japan</option>
+    <option value="Canada">Canada</option>
+    <option value="Germany">Germany</option>
+    <option value="australia">Australia</option>
+   </select></td>
+        </tr>
+         <tr>
+        <td> <label for="picture">Upload Picture</label></td>
+        <td><input required type="file" name="file" id="file"></td>
+    </tr>
+    <tr>
+        <td><input type="reset" name="reset" id="resetbutton"></td>
+    </tr>
+    </table>
+
+    </fieldset>
+    <fieldset>
+        <legend>Course Details</legend>
+        <label  for="course">Select Course</label><br>
+        <select  required ="course" id="">
+    <option value="javafullsatck">Java Full Stack</option>
+    <option value="pythonfullstack">Python Full Stack</option>
+    <option value="datanalyst">Data Analyst</option>
+    <option value="frontend">Fronted Developer</option>
+   </select><br>
+   <label for="mode">Delivery Mode</label>
+   <input type="radio" required name="mode"><label for="mode">ONLINE</label>
+     <input type="radio" required name="mode"><label for="mode">OFFLINE</label><br>
+     <label for="comment">Comments</label><br>
+     <textarea name="message" rows="5" cols="50" placeholder="Ex:Write somthing..."></textarea><br>
+     <input type="submit" name="message" id="mes">
+    </fieldset>
+   </form>
+</body>
+</html>
